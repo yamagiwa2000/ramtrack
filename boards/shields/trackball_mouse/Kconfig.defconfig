@@ -1,0 +1,25 @@
+if SHIELD_TRACKBALL_MOUSE
+
+# 16文字以内
+config ZMK_KEYBOARD_NAME
+    default "PMW3610 Trackball"
+
+# キーを持たないので単体デバイスとして動作させる
+config ZMK_SPLIT
+    default n
+
+# PMW3610はSPI接続なので必須
+config SPI
+    default y
+
+config ZMK_POINTING
+    default y
+
+# badjeff/zmk-pmw3610-driver を有効化
+config PMW3610_ALT
+    default y
+
+config INPUT
+    default y
+
+endif
